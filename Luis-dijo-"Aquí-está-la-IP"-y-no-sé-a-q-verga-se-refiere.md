@@ -12,3 +12,6 @@ En "Nombre de servidor" pueden poner lo que quieran, sin embargo, en dirección 
 
 ![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/a7ca71d9-4d63-41dd-90dd-101fdd4a9b4a)
 
+Ya que le dan a listo, regresan a la pantalla anterior y les debe salir el servidor, solo le dan doble click para entrar.
+
+![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/8b01d0f1-e827-437f-a35b-a8b9a3e2df0e)
