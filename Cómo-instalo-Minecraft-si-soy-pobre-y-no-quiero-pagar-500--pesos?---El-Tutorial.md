@@ -6,8 +6,8 @@ Hola! En este tutorial te enseñaré a instalar SKLauncher y configurarlo para a
 ![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/befecc0a-9b90-4236-a20d-78eaeab192b8)
 
 Aquí habrá 3 opciones:
-- Instalar Optifine 
-- Instalar un pack de mods que optimice el juego
+- [Instalar Optifine](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/C%C3%B3mo-instalo-Minecraft-si-soy-pobre-y-no-quiero-pagar-500--pesos%3F---El-Tutorial#instalar-optifine) 
+- [Instalar un pack de mods que optimice el juego](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/C%C3%B3mo-instalo-Minecraft-si-soy-pobre-y-no-quiero-pagar-500--pesos%3F---El-Tutorial#instalar-un-pack-de-mods-que-optimice-el-juego)
 - Jugar sin optimizaciones (solo si tu laptop/PC es potente)
 ### Instalar Optifine
 Tendrán que ir a la página de https://www.optifine.net/downloads y seleccionar la versión de Minecraft que quieren (en este momento, queremos la 1.20.1, así que haremos click donde dice Preview Versions)
