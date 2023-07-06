@@ -72,4 +72,7 @@ Y cambiamos la "Memoria máxima (RAM)" a algo que nuestra PC aguante, por ejempl
 
 (puedes checar cuanta RAM tienes buscando "RAM" en el buscador de Windows y seleccionando la opción "Ver Información de RAM", será el dato "RAM Instalada")
 
+![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/6e958f88-bbe6-4341-8428-72d4a617aaf3)
+
+
 ![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/74090366-866c-4e5f-8385-9271cfe1d20b)
