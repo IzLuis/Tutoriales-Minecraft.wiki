@@ -14,3 +14,7 @@ Hacemos click en "Más opciones" y editamos los "Argumentos JVM" para modificar 
 Se recomienda la mitad o 3/4 del máximo de la PC, en mi caso tengo 32 GB, entonces le pondré 16 GB
 
 ![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/23d266f3-d061-4e58-826d-2e3b502d5b2f)
+
+# Añadirle RAM al Minecraft desde SKLauncher
+
+[El tutorial está aquí](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/C%C3%B3mo-instalo-Minecraft-si-soy-pobre-y-no-quiero-pagar-500--pesos%3F---El-Tutorial#importante-optimizaci%C3%B3n-de-ram)
