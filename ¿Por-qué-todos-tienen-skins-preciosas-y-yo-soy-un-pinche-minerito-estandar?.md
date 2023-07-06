@@ -18,7 +18,8 @@ Para ponerte la skin mamalona que acabas de encontrar, deberás entrar al servid
 ![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/f34b3e8b-0d70-42d3-8221-876ab3de9868)
 
 Aprietas la letra "T" para escribir en el chat el siguiente comando:
-/skin url enlace
+
+`/skin url enlace`
 
 Obvio en vez de "enlace" vas a pegar el link que copiaste de Skindex
 
