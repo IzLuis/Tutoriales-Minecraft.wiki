@@ -1,8 +1,13 @@
 Hola! En este tutorial te enseñaré a instalar SKLauncher y configurarlo para así poder jugar Minecraft en los servidores del IzLuis.
 
-## Ir a la página web de https://skmedix.pl/downloads y descargar la versión de Windows
+## Instalar SKLauncher
+
+Ir a la página web de https://skmedix.pl/downloads y descargar la versión de Windows
+
 ![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/f59bfa0d-46b2-462d-a722-20dbe2c80199)
-## Abrir el archivo descargado (SKLauncher 3.x.exe) y cuando salga la página de "Login with Microsoft", deberán apretar "Switch to Offline Mode" para que se les active la versión pirata y puedan poner su nombre de usuario
+
+Abrir el archivo descargado (SKLauncher 3.x.exe) y cuando salga la página de "Login with Microsoft", deberán apretar "Switch to Offline Mode" para que se les active la versión pirata y puedan poner su nombre de usuario
+
 ![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/befecc0a-9b90-4236-a20d-78eaeab192b8)
 
 Aquí habrá 3 opciones:
