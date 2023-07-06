@@ -1,5 +1,7 @@
 Hola! En este tutorial te enseñaré a instalar SKLauncher y configurarlo para así poder jugar Minecraft en los servidores del IzLuis.
 
+Nota: Es posible que SKLauncher les pida instalar una versión de Java o SDK, haganlo como les indica, es un programa necesario para jugar Minecraft de cualquier manera
+
 ## Instalar SKLauncher
 
 Ir a la página web de https://skmedix.pl/downloads y descargar la versión de Windows
