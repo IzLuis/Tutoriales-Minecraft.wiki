@@ -7,10 +7,10 @@ Hay 2 respuestas:
 Lo primero que tendrás que hacer es conseguir una skin, recomiendo buscar una en [Skindex](https://www.minecraftskins.com/)
 Ya que la encuentren, le hacen clic
 
-![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/9c1c2f39-af72-4bec-bfb2-2cfd114be5d5)
+![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/c3e18fa2-cf17-4a42-9151-2fe0282cd642)
 
 En la página de la skin, le hacen clic donde dice "Image Link" y copian el enlace que les da abajo
-![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/fdf0c62f-f5ff-449a-a121-2ee49fb7afea)
+![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/c3792afd-4d4c-4660-926e-48dd91b2b2f5)
 
 ### Ponerse una Skin
 Para ponerte la skin mamalona que acabas de encontrar, deberás entrar al servidor (puedes apretar F5 dos veces para verte en tercera persona)
