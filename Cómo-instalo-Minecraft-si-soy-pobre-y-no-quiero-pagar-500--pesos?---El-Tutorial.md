@@ -14,7 +14,7 @@ Aquí habrá 3 opciones:
 - [Instalar Optifine](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/C%C3%B3mo-instalo-Minecraft-si-soy-pobre-y-no-quiero-pagar-500--pesos%3F---El-Tutorial#instalar-optifine) 
 - [Instalar un pack de mods que optimice el juego](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/C%C3%B3mo-instalo-Minecraft-si-soy-pobre-y-no-quiero-pagar-500--pesos%3F---El-Tutorial#instalar-un-pack-de-mods-que-optimice-el-juego)
 - Jugar sin optimizaciones (solo si tu laptop/PC es potente)
-### Instalar Optifine
+## Instalar Optifine
 Tendrán que ir a la página de https://www.optifine.net/downloads y seleccionar la versión de Minecraft que quieren (en este momento, queremos la 1.20.1, así que haremos click donde dice Preview Versions)
 
 ![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/0426a39d-2bb6-42a9-a373-0f9c09774c32)
@@ -35,7 +35,7 @@ Si reiniciamos SKLauncher, ahora veremos la versión Optifine disponible
 
 ![image](https://github.com/IzLuis/Tutoriales-Minecraft/assets/34459781/5276a900-a7dd-459a-9aa3-af87454f01f0)
 
-### Instalar un pack de mods que optimice el juego
+## Instalar un pack de mods que optimice el juego
 
 En la pantalla de inicio de SKLauncher, darán click en la pestaña de "Installations Manager"
 
