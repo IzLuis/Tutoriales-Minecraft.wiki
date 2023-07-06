@@ -5,3 +5,8 @@
 - [Cómo instalo Minecraft si soy pobre y no quiero pagar 500+ pesos? - El Tutorial](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/C%C3%B3mo-instalo-Minecraft-si-soy-pobre-y-no-quiero-pagar-500--pesos%3F---El-Tutorial)
 - [Luis dijo "Aquí está la IP" y no sé a q verga se refiere](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/Luis-dijo-%22Aqu%C3%AD-est%C3%A1-la-IP%22-y-no-s%C3%A9-a-q-verga-se-refiere)
 - [¿Por qué todos tienen skins preciosas y yo soy un pinche minerito estandar?](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/%C2%BFPor-qu%C3%A9-todos-tienen-skins-preciosas-y-yo-soy-un-pinche-minerito-estandar%3F)
+
+
+De todas maneras, siempre puedes decirme "Oye Luis, la neta toy bieeeeeeeen pendejo y no entendí el tutorial, me ayudas?"
+
+Probablemente estaré conectado en el [Discord de Minecraft](https://discord.gg/FV52Kk5hk)
