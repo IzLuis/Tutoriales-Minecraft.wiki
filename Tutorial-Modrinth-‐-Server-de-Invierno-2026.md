@@ -30,7 +30,7 @@ Una vez instalado, abre la aplicación.
    - Selecciona **"Add account"** -> **"Microsoft"**.
    - Usa tu cuenta de Minecraft de siempre.
 
-<img width="727" height="430" alt="image" src="https://github.com/user-attachments/assets/e1f0ff6d-d0c1-4430-96ec-aa213e5d0617" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e1f0ff6d-d0c1-4430-96ec-aa213e5d0617" />
 
    - Si inician sesión correctamente, debe salir su user de Minecraft y skin
 
