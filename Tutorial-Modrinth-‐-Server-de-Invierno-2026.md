@@ -1,6 +1,6 @@
 # 🛠️ Guía de Instalación: Modrinth y Pack del Servidor
 
-Esta guía te ayudará a instalar todo lo necesario para entrar al servidor de un solo golpe usando **Modrinth App**. Esto instalará automáticamente los mods de rendimiento, el chat de voz y las configuraciones necesarias.
+Esta guía te ayudará a instalar todo lo necesario para entrar al servidor de un solo golpe usando **Modrinth App**. Esto instalará automáticamente los mods de rendimiento y las configuraciones necesarias.
 
 > **Nota:** Antes de empezar, asegúrate de haber descargado el archivo `.mrpack` que les compartí ([`SMP Invernal 1.0.0.mrpack`](https://cdn.discordapp.com/attachments/700850117821071392/1454605134213546025/SMP_Invernal_1.0.0.mrpack?ex=6951b219&is=69506099&hm=61f43528928d494f4d4089a2c1b2e7dcd3b9f32e24c14e34698a1be80eda845e&)).
 
