@@ -26,7 +26,7 @@ Modrinth es el launcher que usaremos (es más ligero y rápido que el original d
 Una vez instalado, abre la aplicación.
 
 1. **Inicia Sesión:**
-   - Haz clic en el ícono de perfil (usualmente abajo a la izquierda o arriba).
+   - Haz clic en el ícono de perfil (arriba a la derecha).
    - Selecciona **"Add account"** -> **"Microsoft"**.
    - Usa tu cuenta de Minecraft de siempre.
 
