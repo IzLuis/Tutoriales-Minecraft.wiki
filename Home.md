@@ -12,4 +12,4 @@
 
 De todas maneras, siempre puedes decirme "Oye Luis, la neta toy bieeeeeeeen pendejo y no entendí el tutorial, me ayudas?"
 
-Probablemente estaré conectado en el [Discord de Minecraft](https://discord.gg/FV52Kk5hk) (si entras al discord recomiendo **ampliamente** mutear el canal de Minecraft Stalker y music, si no, tendrás spam de mensajes)
+Probablemente estaré conectado en el [Discord de Minecraft](https://discord.gg/kV2g8My4Td) (si entras al discord recomiendo **ampliamente** mutear el canal de Minecraft Stalker y music, si no, tendrás spam de mensajes)
