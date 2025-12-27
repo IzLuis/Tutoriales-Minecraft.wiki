@@ -7,6 +7,8 @@
 - [¿Por qué todos tienen skins preciosas y yo soy un pinche minerito estandar?](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/%C2%BFPor-qu%C3%A9-todos-tienen-skins-preciosas-y-yo-soy-un-pinche-minerito-estandar%3F)
 - [Tengo Minecraft pagado y mi compu es una verga, pero de todas maneras me va culero (o como ponerle más ram al Minecraft)](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/Tengo-Minecraft-pagado-y-mi-compu-es-una-verga,-pero-de-todas-maneras-me-va-culero-(o-como-ponerle-m%C3%A1s-ram-al-Minecraft))
 
+**Si estás aquí por el server de invierno, no sé cómo llegaste aquí, pero estás buscando esto:**
+- [Luis me pasó un archivo .mr raro y no sé que hacer (o como instalar modrinth para que el admin tenga las cosas más faciles)](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/Tutorial-Modrinth-%E2%80%90-Server-de-Invierno-2026)
 
 De todas maneras, siempre puedes decirme "Oye Luis, la neta toy bieeeeeeeen pendejo y no entendí el tutorial, me ayudas?"
 
