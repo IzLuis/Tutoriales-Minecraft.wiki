@@ -2,7 +2,7 @@
 
 Esta guía te ayudará a instalar todo lo necesario para entrar al servidor de un solo golpe usando **Modrinth App**. Esto instalará automáticamente los mods de rendimiento y las configuraciones necesarias.
 
-> **Nota:** Antes de empezar, asegúrate de haber descargado el archivo `.mrpack` que les compartí ([`SMP Invernal 1.0.2.mrpack`](https://cdn.discordapp.com/attachments/1126336785534951435/1455808759682302066/SMP_Invernal_1.0.2.mrpack?ex=6956130f&is=6954c18f&hm=a43c0317d8547b4106b5987c91a78a3d477991a5bc8c7f71ab0f6336877d715f&)).
+> **Nota:** Antes de empezar, asegúrate de haber descargado el archivo `.mrpack` que les compartí ([`SMP Invernal 1.0.5.mrpack`](https://cdn.discordapp.com/attachments/1126336785534951435/1455818233897680956/SMP_Invernal_1.0.5.mrpack?ex=69561be2&is=6954ca62&hm=49ebef3280510e9f6bbf88dda80b559c6f741ef9dd6df6e3ebf47f25b9c95b56&)).
 
 ---
 
