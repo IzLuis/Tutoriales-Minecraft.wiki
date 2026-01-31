@@ -2,7 +2,7 @@
 
 Esta guía te ayudará a instalar todo lo necesario para entrar al servidor de un solo golpe usando **Modrinth App**. Esto instalará automáticamente los mods de rendimiento y las configuraciones necesarias.
 
-> **Nota:** Antes de empezar, asegúrate de haber descargado el archivo `.mrpack` que les compartí ([`SMP Invernal 1.0.6.mrpack`](https://cdn.discordapp.com/attachments/1126336785534951435/1457917900026413153/SMP_Invernal_1.0.6.mrpack?ex=695dbf5a&is=695c6dda&hm=8cdce513280638a97d58ec4685088d207affc3ddaeb88442aef4b85ae1cb8466&)).
+> **Nota:** Antes de empezar, asegúrate de haber descargado el archivo `.mrpack` que les compartí ([`Cobblemon 1.0.0.mrpack`](https://drive.google.com/uc?export=download&id=1B5mKVRka-VhwfCcj2foTiKi7F_4XKP1E)).
 
 ---
 
