@@ -38,6 +38,7 @@ Una vez instalado, abre la aplicación.
 
 
 2. **Importar el Archivo:**
+   - La forma más fácil es hacerle doble click, si no, sigue las instrucciones.
    - Ve a la pestaña de la izquierda que tiene un icono de **"+"** (Create Instance).
 <img width="293" height="575" alt="image" src="https://github.com/user-attachments/assets/93c84a60-8071-4429-a907-c2381f23f1cd" />
 
