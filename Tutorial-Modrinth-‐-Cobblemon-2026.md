@@ -78,3 +78,4 @@ El paquete ya incluye las texturas necesarias, pero a veces hay que activarlas m
 
 ## 🚀 ¡Todo listo!
 Ya puedes ir a `Multiplayer` y el servidor debería aparecerte en la lista.
+A veces también pondré directamente un botón en la pantalla principal que diga "Entrar al Server".
