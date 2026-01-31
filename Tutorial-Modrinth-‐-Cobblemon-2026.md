@@ -56,6 +56,7 @@ Una vez instalado, abre la aplicación.
 ---
 
 ## 3. Activar los Resource Packs
+(Esto no será necesario siempre, pero está bien saberlo)
 
 El paquete ya incluye las texturas necesarias, pero a veces hay que activarlas manualmente dentro del juego para verlas.
 
