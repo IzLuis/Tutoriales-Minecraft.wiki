@@ -8,7 +8,7 @@
 - [Tengo Minecraft pagado y mi compu es una verga, pero de todas maneras me va culero (o como ponerle más ram al Minecraft)](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/Tengo-Minecraft-pagado-y-mi-compu-es-una-verga,-pero-de-todas-maneras-me-va-culero-(o-como-ponerle-m%C3%A1s-ram-al-Minecraft))
 
 **Si estás aquí por el server de invierno, no sé cómo llegaste aquí, pero estás buscando esto:**
-- [Luis me pasó un archivo .mrpack raro y no sé que hacer (o como instalar modrinth para que el admin tenga las cosas más faciles)](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/Tutorial-Modrinth-%E2%80%90-Server-de-Invierno-2026)
+- [Luis me pasó un archivo .mrpack raro y no sé que hacer (o como instalar modrinth para que el admin tenga las cosas más faciles)](https://github.com/IzLuis/Tutoriales-Minecraft/wiki/Tutorial-Modrinth-%E2%80%90-Cobblemon-2026)
 
 De todas maneras, siempre puedes decirme "Oye Luis, la neta toy bieeeeeeeen pendejo y no entendí el tutorial, me ayudas?"
 
